@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Portfolio Details - OpenWeather ETL Pipeline</title>
+  <meta content="Airflow, Spark, Docker, GCP, BigQuery, Terraform" name="keywords">
+  <meta content="Production-grade ETL pipeline for weather forecasts orchestrated with Airflow, containerized with Docker, and deployed on GCP." name="description">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+</head>
+
+<body class="portfolio-details-page">
+
+  <header id="header" class="header light-background d-flex flex-column">
+    <i class="header-toggle d-xl-none bi bi-list"></i>
+
+    <div class="profile-img">
+      <img src="assets/img/my-profile-img.jpg" alt="Profile" class="img-fluid rounded-circle">
+    </div>
+
+    <a href="index.html" class="logo d-flex align-items-center justify-content-center">
+      <h1 class="sitename">BRICE JOSEPH GYEBRE</h1>
+    </a>
+
+    <div class="social-links text-center">
+      <a href="https://github.com/BriceGyb" class="github"><i class="bi bi-github"></i></a>
+      <a href="https://www.linkedin.com/in/bricegyb/" class="linkedin"><i class="bi bi-linkedin"></i></a>
+    </div>
+
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="index.html#hero"><i class="bi bi-house navicon"></i>Home</a></li>
+        <li><a href="index.html#about"><i class="bi bi-person navicon"></i> About</a></li>
+        <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
+        <li><a href="index.html#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
+        <li><a href="index.html#services"><i class="bi bi-hdd-stack navicon"></i> Services</a></li>
+        <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title dark-background">
+      <div class="container d-lg-flex justify-content-between align-items-center">
+        <h1 class="mb-2 mb-lg-0">Pipeline ETL OpenWeather</h1>
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">Portfolio Details</li>
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->
+
+    <!-- Portfolio Details Section -->
+    <section id="portfolio-details" class="portfolio-details section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <!-- Image Slider -->
+          <div class="col-lg-12">
+            <div class="portfolio-details-slider swiper init-swiper">
+
+              <script type="application/json" class="swiper-config">
+                {
+                  "loop": true,
+                  "speed": 600,
+                  "autoplay": {
+                    "delay": 4500
+                  },
+                  "slidesPerView": "auto",
+                  "pagination": {
+                    "el": ".swiper-pagination",
+                    "type": "bullets",
+                    "clickable": true
+                  }
+                }
+              </script>
+
+              <div class="swiper-wrapper align-items-center">
+
+                <div class="swiper-slide">
+                  <img src="assets/img/portfolio/product-6.jpg" alt="Airflow orchestration">
+                </div>
+
+                <div class="swiper-slide">
+                  <img src="assets/img/portfolio/product-6-1.jpg" alt="Spark transformation">
+                </div>
+
+                <div class="swiper-slide">
+                  <img src="assets/img/portfolio/product-6.jpg" alt="GCP data lake and warehouse">
+                </div>
+
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+
+          <!-- Description Column -->
+          <div class="col-lg-8">
+            <div class="portfolio-description" data-aos="fade-up" data-aos-delay="100">
+              <h2>Production ETL for OpenWeather (Airflow + Spark + GCP)</h2>
+              <p>
+                A production-ready weather pipeline that extracts 5-day forecasts from OpenWeatherMap, transforms the data with Apache Spark, and loads curated datasets into BigQuery on a daily schedule. The stack combines Airflow orchestration, Dockerized tasks, and Terraform-managed GCP resources for reproducibility and reliable operations.
+              </p>
+
+              <p class="fw-bold" style="margin-top: 15px;">Highlights</p>
+              <ul>
+                <li>Automated daily DAG with retries, alerting, and isolated Docker tasks for extract and transform steps.</li>
+                <li>Data lake on GCS with versioned JSON drops; warehouse modeled in BigQuery for analytics and dashboards.</li>
+                <li>Spark jobs flatten nested weather payloads, normalize metrics, convert timestamps, and enforce schema quality gates.</li>
+                <li>Terraform modules provision buckets, datasets, service accounts, and IAM bindings for least-privilege access.</li>
+                <li>Local-first experience via Docker Compose; mirrors production topology for fast onboarding.</li>
+              </ul>
+
+              <p class="fw-bold" style="margin-top: 20px;">Pipeline flow</p>
+              <ul>
+                <li><strong>Extract:</strong> Python container calls OpenWeather API, validates keys, timestamps payloads, and lands raw JSON to GCS.</li>
+                <li><strong>Transform:</strong> Spark container reads the latest drop, flattens nested fields, derives metrics (temp, humidity, pressure), and writes clean tables to BigQuery.</li>
+                <li><strong>Orchestration:</strong> Airflow DAG <code>weather_elt_pipeline_docker_cloud</code> sequences extract then transform, with manual or scheduled triggers.</li>
+              </ul>
+
+              <p class="fw-bold" style="margin-top: 20px;">Deployment notes</p>
+              <ul>
+                <li>Terraform deploys GCP infra; credentials mounted into Airflow and Spark containers.</li>
+                <li>Supports local dev: <code>docker-compose up -d</code>, Airflow init, then trigger DAG from UI or CLI.</li>
+                <li>Production hardening checklist: external Postgres for Airflow metadata, secret manager for keys, monitoring, alerts, and backups.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Sidebar Column -->
+          <div class="col-lg-4">
+            <div class="portfolio-info" data-aos="fade-up" data-aos-delay="200">
+              <h3>Key achievements</h3>
+              <ul>
+                <li>Daily, fully automated weather ingestion and curation.</li>
+                <li>Containerized extract and transform for reproducible runs.</li>
+                <li>Infra-as-code for GCS, BigQuery, and IAM policies.</li>
+                <li>Schema validation and error handling to keep runs healthy.</li>
+              </ul>
+            </div>
+
+            <div class="portfolio-info mt-4" data-aos="fade-up" data-aos-delay="250">
+              <h3>Technologies</h3>
+              <div class="d-flex flex-wrap gap-2 mt-3">
+                <span class="badge bg-primary p-2">Airflow</span>
+                <span class="badge bg-primary p-2">Docker</span>
+                <span class="badge bg-primary p-2">Apache Spark</span>
+                <span class="badge bg-primary p-2">GCP</span>
+                <span class="badge bg-primary p-2">BigQuery</span>
+                <span class="badge bg-primary p-2">GCS</span>
+                <span class="badge bg-primary p-2">Terraform</span>
+                <span class="badge bg-primary p-2">Python</span>
+              </div>
+            </div>
+
+            <div class="portfolio-info mt-4" data-aos="fade-up" data-aos-delay="300">
+              <h3>Resources</h3>
+              <div class="mt-3">
+                <a href="https://github.com/BriceGyb/Pipeline_ETL_OpenWeather" target="_blank" class="btn btn-outline-dark w-100 mb-2">
+                  <i class="bi bi-github"></i> View on GitHub
+                </a>
+                <a href="https://openweathermap.org/api" target="_blank" class="btn btn-outline-secondary w-100 mb-2">
+                  <i class="bi bi-cloud"></i> OpenWeather API
+                </a>
+                <a href="https://airflow.apache.org/docs/" target="_blank" class="btn btn-outline-secondary w-100">
+                  <i class="bi bi-diagram-3"></i> Airflow Docs
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Portfolio Details Section -->
+
+  </main>
+
+  <footer id="footer" class="footer position-relative light-background">
+
+    <div class="container">
+      <div class="copyright text-center ">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">iPortfolio</strong> <span>All Rights Reserved</span></p>
+      </div>
+      <div class="credits">
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
